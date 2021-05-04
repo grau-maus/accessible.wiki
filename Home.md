@@ -24,6 +24,10 @@ API routes that return JSON which is used by the frontend routes for accessing t
 
 Routes that return an HTML page that a user can interact with
 
+## [Wireframes]
+
+Mock diagrams representing the display of frontend routes and components
+
 [EMR]: https://clinfowiki.org/wiki/index.php/EMR
 
 [Feature List]: ./MVP-Feature-List
@@ -33,5 +37,7 @@ Routes that return an HTML page that a user can interact with
 [Database Schema]: ./database-schema
 
 [Frontend Routes]: ./frontend-routes
+
+[Wireframes]: ./wireframes
 
 [API Documentation]: ./api-documentation
