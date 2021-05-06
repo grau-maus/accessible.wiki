@@ -23,6 +23,6 @@ This web app uses the following API routes
 - `GET /api/insurances/<int:insurance_id>`
 
 ### (As a non-admin user)
-### `/api/physicians`
-- `GET/POST/PATCH/DELETE /api/physicians`
-- `GET /api/physicians/<int:physician_id>`
+### `/api/mcps`
+- `GET/POST/PATCH/DELETE /api/mcps`
+- `GET /api/physicians/<int:mcp_id>`
