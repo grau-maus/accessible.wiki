@@ -1,8 +1,11 @@
 
 ## 1. Account log in, log out, and demo account login
-- Users can log in and log out
-- Users can use a demo account to log in and explore the app
-- Users can't use certain features without logging in
+- Users with an *admin* role can...
+  - create / read / update / delete other *non-admin* user accounts
+- Users with a *non-admin* role can...
+  - can log in and log out
+  - can't create / read / update / delete other *non-admin* user accounts
+  - can create / read / update / delete tasks, patients, insurance, and medical care professional data
 - Logged in users are directed to a dashboard
 - Logged out users are directed to a log in page
 
@@ -29,12 +32,12 @@
   - can edit insurance information
   - can access insurance information
 
-## 6. Primary care physicians
+## 6. Medical care professionals
 - Logged in users...
-  - can add new primary care physicians
-  - can remove primary care physicians
-  - can edit primary care physician information
-  - can access primary care physician information
+  - can add new medical care professionals
+  - can remove medical care professionals
+  - can edit medical care professional information
+  - can access medical care professional information
 
 ## 7. Production README
 - Brief explanation of what the app is and does
