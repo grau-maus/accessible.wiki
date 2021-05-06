@@ -36,19 +36,18 @@
   - can edit primary care physician information
   - can access primary care physician information
 
-## 7. Search
-- Logged in users...
-  - can use a search bar to search for...
-    - patients
-    - primary care physicians
-
-## 8. Production README
+## 7. Production README
 - Brief explanation of what the app is and does
 - How to set up and start the development environment
 - Technologies used
 - Link to live site
 - Link to Wiki docs
 
-## 9. Bonus Features
+## 8. Bonus Features
 - Patient notes
 - Billing and invoices
+- Search
+  - Logged in users...
+    - can use a search bar to search for...
+      - patients
+      - primary care physicians
