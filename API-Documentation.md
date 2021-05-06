@@ -10,6 +10,7 @@ This web app uses the following API routes
 ### `/api/tasks`
 - `GET/POST/PATCH/DELETE /api/tasks`
 - `GET /api/tasks/<int:task_id>`
+- `GET /api/tasks/all`
 
 ### (As a non-admin user)
 ### `/api/patients`
